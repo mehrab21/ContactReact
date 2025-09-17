@@ -1,0 +1,137 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\USER THINGS HERE\\DOTNET_PROJECT\\REACTCONTACTAPP\\ReactContactAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FB034A32-A7DF-44D6-8C3D-BCA2CB783410}|AngularTry.csproj|c:\\user things here\\dotnet_project\\reactcontactapp\\reactcontactapi\\controllers\\contactcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB034A32-A7DF-44D6-8C3D-BCA2CB783410}|AngularTry.csproj|solutionrelative:controllers\\contactcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB034A32-A7DF-44D6-8C3D-BCA2CB783410}|AngularTry.csproj|c:\\user things here\\dotnet_project\\reactcontactapp\\reactcontactapi\\models\\dto\\contactuserrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB034A32-A7DF-44D6-8C3D-BCA2CB783410}|AngularTry.csproj|solutionrelative:models\\dto\\contactuserrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB034A32-A7DF-44D6-8C3D-BCA2CB783410}|AngularTry.csproj|c:\\user things here\\dotnet_project\\reactcontactapp\\reactcontactapi\\models\\domains\\contactuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB034A32-A7DF-44D6-8C3D-BCA2CB783410}|AngularTry.csproj|solutionrelative:models\\domains\\contactuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB034A32-A7DF-44D6-8C3D-BCA2CB783410}|AngularTry.csproj|c:\\user things here\\dotnet_project\\reactcontactapp\\reactcontactapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FB034A32-A7DF-44D6-8C3D-BCA2CB783410}|AngularTry.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB034A32-A7DF-44D6-8C3D-BCA2CB783410}|AngularTry.csproj|c:\\user things here\\dotnet_project\\reactcontactapp\\reactcontactapi\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB034A32-A7DF-44D6-8C3D-BCA2CB783410}|AngularTry.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB034A32-A7DF-44D6-8C3D-BCA2CB783410}|AngularTry.csproj|c:\\user things here\\dotnet_project\\reactcontactapp\\reactcontactapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB034A32-A7DF-44D6-8C3D-BCA2CB783410}|AngularTry.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB034A32-A7DF-44D6-8C3D-BCA2CB783410}|AngularTry.csproj|c:\\user things here\\dotnet_project\\reactcontactapp\\reactcontactapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FB034A32-A7DF-44D6-8C3D-BCA2CB783410}|AngularTry.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ContactUserRequestDTO.cs",
+              "DocumentMoniker": "C:\\USER THINGS HERE\\DOTNET_PROJECT\\REACTCONTACTAPP\\ReactContactAPI\\Models\\DTO\\ContactUserRequestDTO.cs",
+              "RelativeDocumentMoniker": "Models\\DTO\\ContactUserRequestDTO.cs",
+              "ToolTip": "C:\\USER THINGS HERE\\DOTNET_PROJECT\\REACTCONTACTAPP\\ReactContactAPI\\Models\\DTO\\ContactUserRequestDTO.cs",
+              "RelativeToolTip": "Models\\DTO\\ContactUserRequestDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T15:34:52.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ContactUser.cs",
+              "DocumentMoniker": "C:\\USER THINGS HERE\\DOTNET_PROJECT\\REACTCONTACTAPP\\ReactContactAPI\\Models\\Domains\\ContactUser.cs",
+              "RelativeDocumentMoniker": "Models\\Domains\\ContactUser.cs",
+              "ToolTip": "C:\\USER THINGS HERE\\DOTNET_PROJECT\\REACTCONTACTAPP\\ReactContactAPI\\Models\\Domains\\ContactUser.cs",
+              "RelativeToolTip": "Models\\Domains\\ContactUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T09:06:58.443Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\USER THINGS HERE\\DOTNET_PROJECT\\REACTCONTACTAPP\\ReactContactAPI\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\USER THINGS HERE\\DOTNET_PROJECT\\REACTCONTACTAPP\\ReactContactAPI\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-16T06:38:43.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ContactController.cs",
+              "DocumentMoniker": "C:\\USER THINGS HERE\\DOTNET_PROJECT\\REACTCONTACTAPP\\ReactContactAPI\\Controllers\\ContactController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ContactController.cs",
+              "ToolTip": "C:\\USER THINGS HERE\\DOTNET_PROJECT\\REACTCONTACTAPP\\ReactContactAPI\\Controllers\\ContactController.cs",
+              "RelativeToolTip": "Controllers\\ContactController.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAUwE8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T14:43:32.705Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\USER THINGS HERE\\DOTNET_PROJECT\\REACTCONTACTAPP\\ReactContactAPI\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\USER THINGS HERE\\DOTNET_PROJECT\\REACTCONTACTAPP\\ReactContactAPI\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAuwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T14:41:00.493Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\USER THINGS HERE\\DOTNET_PROJECT\\REACTCONTACTAPP\\ReactContactAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\USER THINGS HERE\\DOTNET_PROJECT\\REACTCONTACTAPP\\ReactContactAPI\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-14T14:39:43.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\USER THINGS HERE\\DOTNET_PROJECT\\REACTCONTACTAPP\\ReactContactAPI\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\USER THINGS HERE\\DOTNET_PROJECT\\REACTCONTACTAPP\\ReactContactAPI\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T14:31:55.373Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
